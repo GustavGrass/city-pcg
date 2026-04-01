@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://nyedd5f75yh"]
+
+[ext_resource type="Script" uid="uid://xjjdmn2s4tru" path="res://scripts/main_pgc.gd" id="1_imghw"]
+[ext_resource type="PackedScene" uid="uid://bs72ogkvdd7d6" path="res://addons/proto_controller/proto_controller.tscn" id="2_08hpn"]
+
+[node name="main" type="Node3D" unique_id=1481317864]
+script = ExtResource("1_imghw")
+
+[node name="ProtoController" parent="." unique_id=1975628811 instance=ExtResource("2_08hpn")]
+can_freefly = true
+input_left = "move_left"
+input_right = "move_right"
+input_forward = "move_up"
+input_back = "move_down"
+input_jump = "move_jump"
+input_sprint = "move_sprint"
+input_freefly = "move_freefly"
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1012869592]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 79.15927, 0)
+light_color = Color(0.81960785, 0.56078434, 1, 1)
+light_energy = 6.084
+light_indirect_energy = 5.636
+light_volumetric_fog_energy = 5.935
+omni_range = 4096.0
+omni_attenuation = 0.439

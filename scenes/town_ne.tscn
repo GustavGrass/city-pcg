@@ -1,0 +1,73 @@
+[gd_scene format=3 uid="uid://dqo2g6bxd74wv"]
+
+[sub_resource type="PrismMesh" id="PrismMesh_7iui7"]
+
+[sub_resource type="PrismMesh" id="PrismMesh_nbqf0"]
+
+[node name="townNE" type="CSGBox3D" unique_id=1385394313]
+use_collision = true
+size = Vector3(16, 1, 16)
+
+[node name="Corner" type="CSGBox3D" parent="." unique_id=1135615599]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 3, -6)
+size = Vector3(4, 5, 4)
+
+[node name="CSGMesh3D" type="CSGMesh3D" parent="Corner" unique_id=1406814418]
+transform = Transform3D(4, 0, 0, 0, 2, 0, 0, 0, 4, 0, 3.5, 0)
+mesh = SubResource("PrismMesh_7iui7")
+
+[node name="CSGMesh3D2" type="CSGMesh3D" parent="Corner" unique_id=1375621411]
+transform = Transform3D(-1.7484555e-07, 0, 4, 0, 2, 0, -4, 0, -1.7484555e-07, 0, 3.5, 0)
+mesh = SubResource("PrismMesh_7iui7")
+
+[node name="Corner2" type="CSGBox3D" parent="." unique_id=365425392]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 3, -6)
+size = Vector3(4, 5, 4)
+
+[node name="CSGMesh3D" type="CSGMesh3D" parent="Corner2" unique_id=1294895389]
+transform = Transform3D(4, 0, 0, 0, 2, 0, 0, 0, 4, 0, 3.5, 0)
+mesh = SubResource("PrismMesh_7iui7")
+
+[node name="CSGMesh3D2" type="CSGMesh3D" parent="Corner2" unique_id=2066045793]
+transform = Transform3D(-1.7484555e-07, 0, 4, 0, 2, 0, -4, 0, -1.7484555e-07, 0, 3.5, 0)
+mesh = SubResource("PrismMesh_7iui7")
+
+[node name="Corner3" type="CSGBox3D" parent="." unique_id=174638463]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 3, 6)
+size = Vector3(4, 5, 4)
+
+[node name="CSGMesh3D" type="CSGMesh3D" parent="Corner3" unique_id=1665663605]
+transform = Transform3D(4, 0, 0, 0, 2, 0, 0, 0, 4, 0, 3.5, 0)
+mesh = SubResource("PrismMesh_7iui7")
+
+[node name="CSGMesh3D2" type="CSGMesh3D" parent="Corner3" unique_id=1860568465]
+transform = Transform3D(-1.7484555e-07, 0, 4, 0, 2, 0, -4, 0, -1.7484555e-07, 0, 3.5, 0)
+mesh = SubResource("PrismMesh_7iui7")
+
+[node name="Corner4" type="CSGBox3D" parent="." unique_id=1255442001]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 3, 6)
+size = Vector3(4, 5, 4)
+
+[node name="CSGMesh3D" type="CSGMesh3D" parent="Corner4" unique_id=500860921]
+transform = Transform3D(4, 0, 0, 0, 2, 0, 0, 0, 4, 0, 3.5, 0)
+mesh = SubResource("PrismMesh_7iui7")
+
+[node name="CSGMesh3D2" type="CSGMesh3D" parent="Corner4" unique_id=316727683]
+transform = Transform3D(-1.7484555e-07, 0, 4, 0, 2, 0, -4, 0, -1.7484555e-07, 0, 3.5, 0)
+mesh = SubResource("PrismMesh_7iui7")
+
+[node name="Wall" type="CSGBox3D" parent="." unique_id=911041796]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 6)
+size = Vector3(8, 5, 4)
+
+[node name="CSGMesh3D" type="CSGMesh3D" parent="Wall" unique_id=1443898020]
+transform = Transform3D(-1.7484555e-07, 0, 8, 0, 2, 0, -4, 0, -3.496911e-07, 0, 3.5, 0)
+mesh = SubResource("PrismMesh_nbqf0")
+
+[node name="Wall2" type="CSGBox3D" parent="." unique_id=659454403]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 3, 0)
+size = Vector3(8, 5, 4)
+
+[node name="CSGMesh3D" type="CSGMesh3D" parent="Wall2" unique_id=1399844170]
+transform = Transform3D(-1.7484555e-07, 0, 8, 0, 2, 0, -4, 0, -3.496911e-07, 0, 3.5, 0)
+mesh = SubResource("PrismMesh_nbqf0")
